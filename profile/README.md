@@ -42,8 +42,8 @@ curl -fsSL https://raw.githubusercontent.com/bary-lab/kerndeck/main/install.sh |
 | :--- | :--- | :--- |
 | [**`bary`**](https://github.com/bary-lab/bary) | Headless Blender Cycles / 3D CLI | **`849 KiB` lite / `3.67 MiB` GPU / `53 MiB` Pro** headless 3D/CAD & WGSL cinema path tracer — `51/53` scenes & `10/10` animations faster than Blender 5.3.1 Cycles, Slim MCP. |
 | [**`bary-web`**](https://github.com/bary-lab/bary-web) | Heavy WebGL / unverified AI 3D | **`78 KB` WASM + WebGPU** 3D runtime & browser review layer — HDR IBL, SSR, 3D physics, `verify-3d`, `35 KB` zero-CDN HTML export & 1-line `bary/three` drop-in. |
-| [**`rugor`**](https://github.com/bary-lab/rugor) | Substance Designer CLI | **`686 KB` lite / `2.20 MiB` GPU `#![forbid(unsafe_code)]`** 4K/8K procedural PBR & photo-to-PBR engine — OpenUSD `.usda`, MaterialX `.mtlx`, glTF `.glb`, OpenEXR & Slim MCP. |
-| [**`strath`**](https://github.com/bary-lab/strath) | Gaea / World Machine CLI | **`718 KiB` lite / `2.15 MiB` GPU `#![forbid(unsafe_code)]`** fused `wgpu` hydraulic erosion & open-world generator — GeoJSON, GeoTIFF, `.glb`/`.usda`, UE5 LODs & Slim MCP. |
+| [**`rugor`**](https://github.com/bary-lab/rugor) | Substance Designer | **`735 KB` lite / `2.26 MiB` GPU `#![forbid(unsafe_code)]`** 4K/8K procedural PBR & photo-to-PBR engine — **50 ops** (`flood_fill`, `stochastic_tile`, `reaction_diffusion`, RNM `normal_blend`, `morphology`, `gradient_dynamic`, 16-bit normal, `subsurface`), OpenUSD `.usda`, MaterialX `.mtlx`, glTF `.glb`, `wasm32` & Slim MCP. |
+| [**`strath`**](https://github.com/bary-lab/strath) | Gaea / World Machine | **`783 KiB` lite / `2.21 MiB` GPU `#![forbid(unsafe_code)]`** fused `wgpu` erosion & open-world generator — 6 VRAM erosion kernels, 45 ops (watersheds, viewshed, snow avalanche, A* switchback roads, solar insolation, 3D volumetric overhangs/arches + SDF renderer), GeoTIFF/GeoJSON/contours, textured `.glb`/OpenUSD, `wasm32` & Slim MCP. |
 
 ### 2. Video, Design, Diagrams & Presentations
 
@@ -53,15 +53,15 @@ curl -fsSL https://raw.githubusercontent.com/bary-lab/kerndeck/main/install.sh |
 | [**`vernis`**](https://github.com/bary-lab/vernis) | ImageMagick / Satori / Chrome | **`1.30 MiB` lite / `2.26 MiB` GPU** headless graphic design & poster engine — HTML/CSS import, data-viz charts, W3C Design Tokens, APNG/GIF, print PDF 1.7 & Slim MCP. |
 | [**`rulen`**](https://github.com/bary-lab/rulen) | Graphviz / Mermaid-CLI | **Sub-1MB (`946 KB`) zero-dep** diagram engine — Mermaid (8 dialects) + DOT + JSON IR + `from-sql`/`from-compose`, semantic `rulen diff`, Browser Live Studio & Slim MCP. |
 | [**`kerndeck`**](https://github.com/bary-lab/kerndeck) | `python-pptx` / Chrome PDF | **Sub-1MB (`0.80 MB`)** presentation & report engine — editable `.pptx` (embedded Excel charts + Mermaid shapes), vector `.pdf`, standalone HTML5 decks, `eval --autofix` & Slim MCP. |
-| [**`tendo`**](https://github.com/bary-lab/tendo) | Spine / Live2D CLI | **`800 KB` lite / `980 KB` full** headless 2D skeletal rigging & animation engine — CDT, DQS, Live2D `WarpDeformer`, WAV lip-sync, SVG/PSD import & Spine 4.2 export. |
+| [**`tendo`**](https://github.com/bary-lab/tendo) | Spine / Live2D CLI | **`865 KB` lite / `1.05 MB` full** headless 2D skeletal rigging & animation engine — CDT, DQS, Live2D `WarpDeformer` cages, 2.5D param grids & clipping, Spine 4.2 JSON/`.skel` (`drawOrder`, attachments, hitboxes, points, physics), SVG/PSD 16-bit, WAV lip-sync, Godot/Unity/CSS export, NEON/SSE2 SIMD, `wasm32` & Slim MCP. |
 
 ### 3. Hardcore Engineering: CAD, FEA & Hardware EDA
 
 | Engine | Replaces | Footprint & Highlights |
 | :--- | :--- | :--- |
 | [**`kyrn`**](https://github.com/bary-lab/kyrn) | OpenCASCADE / OpenSCAD | **`1.10 MiB` lite / `1.24 MiB` full zero-dep `#![forbid(unsafe_code)]`** true analytic B-Rep & NURBS CAD kernel — STEP AP242, ROS 2/MuJoCo URDF, 3×3 inertia tensor, ISO hardware, DFM & Slim MCP. |
-| [**`voigt`**](https://github.com/bary-lab/voigt) | CalculiX / ANSYS CLI | **Sub-1MB (`930 KB`) `#![forbid(unsafe_code)]`** 3D FEA engine — curved STEP AP242 import, J2 plasticity, nonlinear dynamics, random vibration PSD, 3D SIMP topology optimization & WASM. |
-| [**`kirch`**](https://github.com/bary-lab/kirch) | KiCad / SPICE glue stacks | **Sub-1MB (`833 KB`) zero-dep `#![forbid(unsafe_code)]`** closed-loop hardware EDA — MNA SPICE, IPC-2141 SI impedance, BGA fanout, bidirectional KiCad, 3D `.glb`, `--fab-zip` & WASM. |
+| [**`voigt`**](https://github.com/bary-lab/voigt) | CalculiX / ANSYS CLI | **Sub-1MB (`0.99 MiB`) `#![forbid(unsafe_code)]`** 3D FEA engine — curved STEP AP242, multi-material, orthotropic Tsai-Wu, J2 plasticity, Total Lagrangian nonlinear, Newmark dynamics, prestressed modal, NASA random vibration PSD, Stefan-Boltzmann radiation, Winkler foundation, ASME SCL, multi-loadcase, 3D SIMP topopt & `wasm32`. |
+| [**`kirch`**](https://github.com/bary-lab/kirch) | KiCad / SPICE glue stacks | **Sub-1MB (`930 KB`) zero-dep `#![forbid(unsafe_code)]`** closed-loop hardware EDA — MNA SPICE (buck `sw`, transformers `K`, `.noise`, FFT THD, S-params `.s2p`, `.cir`, sweeps/temp/MC), IPC-2141/2221 SI & crosstalk, BGA fanout, `kirch panel`/`bom`/`diff`, IPC-D-356, bidirectional KiCad, 3D `.glb`, `--fab-zip` & `wasm32`. |
 
 ---
 
